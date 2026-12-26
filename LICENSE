@@ -1,56 +1,140 @@
-# Personal Use & Author Protection License (PUAPL)
+                PERSONAL USE & AUTHOR PROTECTION LICENSE
+                       Preview, 26 December 2026
+                        PUAPL-Preview-2026-12-26
 
-**Preview Edition — December 16, 2026**  
-**Identifier:** PUAPL-Preview-2026-12-16
+                                Preamble
 
-**Project:** [PROJECT NAME]  
-**Project copyright:** Copyright (c) [YEAR(S)] [PROJECT COPYRIGHT HOLDER(S)].  
-**Project licensor:** [PERSON(S) OR ENTITY/ENTITIES AUTHORIZED TO LICENSE THE PROJECT]
+  The Personal Use & Author Protection License allows people to use a
+work and make private changes to it. The creator retains control over
+the distribution of the work, including modified versions.
 
-**License text creator and copyright holder:** Gui64977 (João Guilherme), 2026.
+                          TERMS AND CONDITIONS
 
-The Project Licensor controls permissions concerning the Project. The License Text Author created PUAPL and does not acquire ownership of projects that adopt it.
+  0. Definitions.
 
-## 1. Permissions
+  The "Project" is the work or release to which this edition of the
+License is applied. If the accompanying notice identifies only certain
+parts of a work, the Project consists of those parts alone. Including
+this text for reference does not license the surrounding work.
 
-The Project Licensor grants you a non-exclusive, royalty-free license to:
+  A "Licensor" is a rights holder or authorized representative who
+supplies this text as the governing license for the Project or
+designates this edition in an accompanying notice. Each Licensor grants
+only rights they control. "You" refers to anyone exercising the
+permissions granted here.
 
-- Download from authorized sources, install, and use the Project for personal, non-commercial purposes, including multiplayer use without distributing the Project.
-- Study, test, and privately modify the Project, and keep private copies or backups.
-- Create, publish, livestream, and monetize gameplay videos, screenshots, tutorials, reviews, and demonstrations, including those featuring private modifications. Advertising, sponsorships, donations, subscriptions, and paid media access are permitted, provided the content does not distribute the Project, disclose protected source code, or make its assets separately available for reuse.
-- Share links to official or authorized download pages.
+  1. Personal Use.
 
-## 2. Restrictions
+  Subject to these terms, each Licensor grants you a worldwide,
+non-exclusive, royalty-free license to exercise the permissions in
+sections 1 and 2.
 
-Without prior written permission from the relevant Project Licensor, you may not:
+  You may download the Project from an authorized source and install,
+load, use, study, test and privately modify it for personal,
+non-commercial purposes. This includes using the Project with compatible
+software. Anyone may share links to authorized download pages.
 
-- Redistribute, reupload, mirror, or republish the Project or any covered part, whether original or modified, free or paid.
-- Copy, adapt, port, or reuse protected Project code or assets in another project, except for the private modifications permitted above.
-- Sell, sublicense, charge for access to, or otherwise commercially exploit the Project or its components. Monetization of permitted media content is expressly exempt.
-- Falsely claim authorship or ownership, or remove, obscure, or falsify copyright, attribution, or license notices.
+  2. Gameplay and Showcases.
 
-All rights not expressly granted are reserved. You retain rights in your own original contributions, but private modifications do not transfer ownership of underlying Project material or grant redistribution rights.
+  You may record, publish and monetize gameplay featuring the Project.
+You may also publish and monetize a YouTube video showcasing the Project
+if you include a link to the Project's official download page in the
+video description.
 
-## 3. Third-party materials and previous releases
+  A showcase is a video whose main purpose is to present or review the
+Project. The link requirement applies to YouTube showcases even when
+they take the form of gameplay. It does not apply merely because the
+Project appears during ordinary gameplay.
 
-Third-party materials retain their applicable licenses. PUAPL does not override independently granted permissions or restrict rights that cannot lawfully be waived, including applicable statutory exceptions. Ideas, mathematical algorithms as such, and independently developed implementations are not claimed as exclusive property under this license.
+  You may use the Project as needed to produce these videos. This
+permission covers the appearance of the Project in the recording. It
+does not authorize distributing Project files or supplying individual
+assets for separate reuse.
 
-Previously granted permissions remain governed by the terms under which they were granted. Future PUAPL editions do not automatically replace the terms of an existing release.
+  3. Restrictions.
 
-## 4. Termination and disclaimer
+  Except as permitted by sections 1 and 2 or preserved by section 4, you
+must obtain advance written permission from each relevant Licensor
+before you do any of the following:
 
-To the extent permitted by law, permissions under this license terminate upon a material breach and may be reinstated in writing by the relevant Project Licensor.
+    a) Share any protected part of the Project, publicly or privately,
+       free or paid, in its original or modified form. This includes
+       mirrors, reuploads, distributed forks, mods and patches
+       containing protected material, even if split, encoded, converted,
+       delivered indirectly or usable only with the original.
 
-The Project is provided "AS IS", without warranties. The Project Licensor and contributing rights holders disclaim liability arising from its use to the maximum extent permitted by law. If a provision is unenforceable, the remaining provisions continue to apply where lawful.
+    b) Copy, adapt, port or reuse protected Project material in another
+       work. For example, distributing textures with a world, another
+       pack or an installer requires separate permission.
 
-## 5. License text authorship and adoption
+    c) Give others remote access to use your copy of the Project.
 
-PUAPL was created by Gui64977 (João Guilherme). Anyone may adopt, copy, and distribute this complete license text with projects, including commercial projects, provided its substantive terms and license authorship notices remain unchanged. Designated Project identification fields and non-substantive formatting may be customized. Project ownership remains with the respective rights holders.
+    d) Sell, rent, sublicense, charge for access to or otherwise
+       commercially exploit the Project. This includes requiring a
+       donation, membership or purchase for access, even through an
+       intermediary.
 
-Only the License Text Author or an expressly authorized party may publish editions represented as official PUAPL releases. Additional Project permissions may be granted separately by its Project Licensor.
+    e) Remove, hide or change copyright, attribution or license notices
+       in the Project or its copies.
 
----
+  You must not falsify notices or misrepresent authorship, ownership or
+official endorsement.
 
-This preview may be expressly adopted as a Project license. It is not the official PUAPL 1.0 release, scheduled for **January 1, 2027**.
+  4. Rights Reserved.
 
-**License Text Author:** Gui64977 (João Guilherme).
+  Rights holders retain their rights. You retain your rights in your
+original contributions without acquiring the right to distribute
+underlying Project material. All rights not expressly granted are
+reserved.
+
+  Third-party terms still apply. This License preserves statutory
+exceptions, independent rights and separate permissions. It claims no
+exclusive rights in ideas, mathematical algorithms as such or
+independent implementations.
+
+  You may share independently created tools and mods if they contain no
+protected Project material and otherwise require no permission from the
+Licensor.
+
+  5. Duration and Termination.
+
+  Permissions last for the duration of the licensed rights unless
+terminated under this section. Later editions, changes in terms or
+withdrawal of the Project do not by themselves change earlier grants.
+
+  Where permitted by law, a material breach automatically ends your
+permissions under sections 1 and 2 for the affected Project.
+Unauthorized redistribution or unauthorized commercial exploitation is a
+material breach. You must stop uses that depend on the terminated
+permissions. Each Licensor may reinstate their grant in writing without
+waiving claims for earlier breaches.
+
+  6. Disclaimer of Warranty.
+
+  TO THE FULLEST EXTENT PERMITTED BY LAW, THE PROJECT IS PROVIDED "AS
+IS" WITHOUT EXPRESS OR IMPLIED WARRANTIES, INCLUDING MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
+
+  7. Limitation of Liability.
+
+  TO THE FULLEST EXTENT PERMITTED BY LAW, THE LICENSOR AND CONTRIBUTING
+RIGHTS HOLDERS DISCLAIM LIABILITY FOR LOSSES OR DAMAGES ARISING FROM USE
+OF OR INABILITY TO USE THE PROJECT.
+
+  If any provision is unenforceable, the others remain effective where
+lawful.
+
+  8. Use of This License Text.
+
+  Anyone may adopt, copy and distribute this complete text, including
+with commercial projects. Preserve the wording and copyright notice.
+Formatting may change. Keep project notices, exclusions and extra
+permissions separate. Adoption gives the license author no rights in the
+Project.
+
+  Only the license author or someone expressly authorized by that author
+may present an edition as an official PUAPL release.
+
+                      END OF TERMS AND CONDITIONS
+
+                 PUAPL © 2026 Gui64977 (João Guilherme)
